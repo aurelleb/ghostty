@@ -257,15 +257,15 @@ msgstr "Bir komut çalıştır…"
 
 #: src/apprt/gtk/class/application.zig:1708
 msgid "The keybind was revoked by the system."
-msgstr ""
+msgstr "Kısayol sistem tarafından devredışı bırakıldı."
 
 #: src/apprt/gtk/class/application.zig:1710
 msgid "The keybind was denied by the system."
-msgstr ""
+msgstr "Kısayol sistem tarafından reddedildi."
 
 #: src/apprt/gtk/class/application.zig:1721
 msgid "Global keybind unavailable"
-msgstr ""
+msgstr "Sistemsel kısayol bulunamadı"
 
 #: src/apprt/gtk/class/clipboard_confirmation_dialog.zig:198
 msgid ""
